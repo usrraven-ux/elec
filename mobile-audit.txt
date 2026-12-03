@@ -1,0 +1,12 @@
+﻿  ok   / ΓÇö scrollW=360px, text=14px, no overflow
+  ok   /tneb-bill-calculator ΓÇö scrollW=360px, text=18px, no overflow
+  ok   /tneb-bill-calculator/500 ΓÇö scrollW=360px, text=14px, no overflow
+  ok   /tneb-bill-calculator/commercial ΓÇö scrollW=360px, text=18px, no overflow
+  ok   /tneb-slab-rates ΓÇö scrollW=360px, text=18px, no overflow
+  ok   /tneb-tariff-old-vs-new ΓÇö scrollW=360px, text=18px, no overflow
+  ok   /tneb-bill-status ΓÇö scrollW=360px, text=18px, no overflow
+  ok   /tamil-nadu ΓÇö scrollW=360px, text=18px, no overflow
+  ok   /blog ΓÇö scrollW=360px, text=18px, no overflow
+  ok   /blog/the-500-unit-cliff ΓÇö scrollW=360px, text=18px, no overflow
+
+mobile audit: all 10 routes pass at 360├ù740
